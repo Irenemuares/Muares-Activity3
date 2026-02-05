@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Specialty</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+:root{
+    --sky-blue:#87CEEB;
+    --soft-blue:#EAF6FB;
+    --cream:#FFFDF8;
+    --teal:#5FB3C4;
+    --accent:#FFE8A3;
+    --text:#2C3E50;
+}
+
+body{
+    background-color:var(--cream);
+    color:var(--text);
+    font-family:"Segoe UI", system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar{
+    background-color:var(--sky-blue);
+}
+.navbar-brand,
+.nav-link{
+    color:#fff !important;
+    font-weight:500;
+}
+.nav-link:hover{
+    color:var(--accent) !important;
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(180deg, var(--sky-blue), var(--soft-blue));
+    color:#fff;
+}
+
+/* BUTTONS */
+.btn-sky{
+    background-color:var(--teal);
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 26px;
+}
+.btn-sky:hover{
+    background-color:#4aa3b5;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 0;
+}
+
+/* ABOUT SECTION */
+#about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height:300px;
+}
+
+/* SERVICES */
+#services{
+    background-color:var(--soft-blue);
+}
+
+.card{
+    border:none;
+    border-radius:16px;
+    background-color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+    overflow:hidden;
+    transition:transform .2s ease;
+}
+.card:hover{
+    transform:translateY(-6px);
+}
+.card-img-top{
+    height:200px;
+    object-fit:cover;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+}
+
+#contact .form-control {
+    border-radius: 8px;
+}
+
+#contact button {
+    border-radius: 8px;
+    padding: 10px 26px;
+}
+
+/* FOOTER */
+footer{
+    background-color:var(--sky-blue);
+    color:rgba(255, 255, 255, 0.829);
+    padding:20px 0;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+    <a class="navbar-brand" href="#">My Specialty</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Our Specialty</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center" style="margin-top:70px;">
+<div class="container">
+    <h1 class="display-5 fw-semibold">JEMRENE MICH SPECIALTY</h1>
+    <p class="lead">Made with love, served with happiness.</p>
+    <a href="#services" class="btn btn-sky btn-lg mt-3">Buy Now</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+    <h2 class="mb-4">About Us</h2>
+    <p>
+        Discover savory dishes and sweet treats crafted with care, flavor,
+        and joy in every bite.
+    </p>
+</div>
+</section>
+
+<!-- SERVICES WITH IMAGES -->
+<section id="services">
+<div class="container">
+    <h2 class="text-center mb-5">Our Specialty</h2>
+
+    <div class="row g-4">
+
+        <!-- Savory -->
+        <div class="col-md-4">
+            <div class="card h-100 text-center">
+                <img src="Savory Dishes.webp" class="card-img-top" alt="Savory Dishes">
+                <div class="card-body">
+                    <h5 class="card-title">Savory Dishes</h5>
+                    <p class="card-text text-muted">
+                        Delicious meals prepared fresh and full of flavor.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sweet -->
+        <div class="col-md-4">
+            <div class="card h-100 text-center">
+                <img src="Sweet Treats.webp" class="card-img-top" alt="Sweet Treats">
+                <div class="card-body">
+                    <h5 class="card-title">Sweet Treats</h5>
+                    <p class="card-text text-muted">
+                        Soft, sweet desserts made with love.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Street Foods -->
+        <div class="col-md-4">
+            <div class="card h-100 text-center">
+                <img src="Street Foods and Snacks.webp" class="card-img-top" alt="Street Foods">
+                <div class="card-body">
+                    <h5 class="card-title">Street Foods and Snacks</h5>
+                    <p class="card-text text-muted">
+                        You don't need a silver fork to eat good food.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+    <h2 class="mb-4">Contact Us</h2>
+    <p>Email: @jemrenemichspecialty.com</p>
+    <p>Phone: 09622850061</p>
+    <p>Visit us at: Lovers in Paris City</p>
+    <p>Business Hour: 8:00 am to 6:00 pm</p>
+    
+    
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My Specialty. All Rights Reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
